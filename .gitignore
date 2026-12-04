@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 权重与训练产物
+*.pt
+*.onnx
+*.engine
+runs/
+weights/
+
+# 数据集（体积大 + 产线保密）
+datasets/parts/
+data/
+
+# 检测输出
+outputs/
+*.csv
+*.mp4
+
+.vscode/
+.idea/
+.DS_Store

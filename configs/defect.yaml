@@ -1,0 +1,13 @@
+# ultralytics 数据集配置
+path: datasets/parts
+train: images/train
+val: images/val
+test: images/test
+
+# 5 类表面缺陷
+names:
+  0: scratch   # 划痕
+  1: dent      # 凹陷
+  2: burr      # 毛刺
+  3: rust      # 锈蚀
+  4: stain     # 脏污
